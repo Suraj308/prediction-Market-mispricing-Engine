@@ -1,0 +1,14 @@
+{
+  "database": "data/markets.sqlite3",
+  "fees_bps": {
+    "polymarket": 100,
+    "kalshi": 100
+  },
+  "paper": {
+    "starting_bankroll": 10000,
+    "kelly_fraction": 0.25,
+    "settlement_confidence": 0.995,
+    "fill_probability": 0.9,
+    "max_contracts_per_trade": 100
+  }
+}

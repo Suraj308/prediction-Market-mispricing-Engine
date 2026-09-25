@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prediction-market-mispricing-engine"
+version = "0.1.0"
+description = "SQLite-backed prediction market order-book collector, replay scanner, and paper trader."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Prediction Market Mispricing Engine contributors" }]
+dependencies = []
+
+[project.scripts]
+mispricing = "mispricing_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
